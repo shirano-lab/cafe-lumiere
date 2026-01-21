@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News - カフェ ルミエール | お知らせ</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        /* News Specific Styles */
+        .news-filter {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 40px;
+        }
+
+        .filter-btn {
+            padding: 8px 20px;
+            border: 1px solid #ddd;
+            background: transparent;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: var(--transition);
+            font-size: 0.9rem;
+        }
+
+        .filter-btn.active,
+        .filter-btn:hover {
+            background-color: var(--color-primary);
+            color: white;
+            border-color: var(--color-primary);
+        }
+
+        .news-list {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .news-item {
+            display: flex;
+            gap: 20px;
+            padding: 25px 0;
+            border-bottom: 1px solid #eee;
+            transition: var(--transition);
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .news-item:hover {
+            opacity: 0.7;
+        }
+
+        .news-meta {
+            min-width: 120px;
+        }
+
+        .news-date {
+            display: block;
+            color: #888;
+            font-size: 0.9rem;
+            margin-bottom: 5px;
+        }
+
+        .category-tag {
+            display: inline-block;
+            padding: 4px 10px;
+            font-size: 0.8rem;
+            background-color: #eee;
+            border-radius: 4px;
+            color: #555;
+        }
+
+        .category-tag.info {
+            background-color: #e3f2fd;
+            color: #1976d2;
+        }
+
+        .category-tag.event {
+            background-color: #fce4ec;
+            color: #c2185b;
+        }
+
+        .category-tag.menu {
+            background-color: #e8f5e9;
+            color: #388e3c;
+        }
+
+        .news-title {
+            font-size: 1.1rem;
+            font-weight: 500;
+        }
+
+        @media(max-width: 600px) {
+            .news-item {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo"><a href="index.html">Cafe Lumière</a></div>
+        <nav class="nav">
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Top</a></li>
+                <li><a href="concept.html" class="nav-link">Concept</a></li>
+                <li><a href="menu.html" class="nav-link">Menu</a></li>
+                <li><a href="access.html" class="nav-link">Access</a></li>
+                <li><a href="news.html" class="nav-link active">News</a></li>
+            </ul>
+        </nav>
+        <div class="header-actions">
+            <a href="#" class="btn btn-reserve">ご予約</a>
+            <div class="hamburger">
+                <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="page-header">
+            <img src="assets/images/hero_interior.png" alt="お知らせ">
+            <h1>News</h1>
+        </div>
+
+        <section class="section">
+            <div class="container">
+
+                <div class="news-filter">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="info">Information</button>
+                    <button class="filter-btn" data-filter="event">Event</button>
+                    <button class="filter-btn" data-filter="menu">New Menu</button>
+                </div>
+
+                <div class="news-list">
+                    <a href="#" class="news-item" data-category="menu">
+                        <div class="news-meta">
+                            <span class="news-date">2024.04.15</span>
+                            <span class="category-tag menu">Menu</span>
+                        </div>
+                        <h3 class="news-title">春の新作！桜と抹茶のシフォンケーキが登場しました</h3>
+                    </a>
+                    <a href="#" class="news-item" data-category="info">
+                        <div class="news-meta">
+                            <span class="news-date">2024.04.01</span>
+                            <span class="category-tag info">Info</span>
+                        </div>
+                        <h3 class="news-title">4月の営業時間変更のお知らせ</h3>
+                    </a>
+                    <a href="#" class="news-item" data-category="event">
+                        <div class="news-meta">
+                            <span class="news-date">2024.03.20</span>
+                            <span class="category-tag event">Event</span>
+                        </div>
+                        <h3 class="news-title">【満員御礼】3/30開催：ハンドドリップワークショップについて</h3>
+                    </a>
+                    <a href="#" class="news-item" data-category="menu">
+                        <div class="news-meta">
+                            <span class="news-date">2024.03.10</span>
+                            <span class="category-tag menu">Menu</span>
+                        </div>
+                        <h3 class="news-title">ホワイトデー限定スイーツのご案内</h3>
+                    </a>
+                    <a href="#" class="news-item" data-category="info">
+                        <div class="news-meta">
+                            <span class="news-date">2024.03.01</span>
+                            <span class="category-tag info">Info</span>
+                        </div>
+                        <h3 class="news-title">公式ウェブサイトをリニューアルオープンしました</h3>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <a href="index.html" class="footer-logo">Cafe Lumière</a>
+            <div class="footer-sns">
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-line"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            </div>
+            <div class="footer-info">
+                <p>OPEN 10:00 - 20:00 / CLOSED Tue.</p>
+                <p>Tel: 03-1234-5678</p>
+            </div>
+            <p class="copyright">&copy; 2024 Cafe Lumière All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="assets/js/main.js"></script>
+    <script>
+        // News Filtering
+        document.addEventListener('DOMContentLoaded', () => {
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const newsItems = document.querySelectorAll('.news-item');
+
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    // Remove active class from all buttons
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    // Add active class to clicked button
+                    btn.classList.add('active');
+
+                    const filterValue = btn.getAttribute('data-filter');
+
+                    newsItems.forEach(item => {
+                        if (filterValue === 'all' || item.getAttribute('data-category') === filterValue) {
+                            item.style.display = 'flex';
+                        } else {
+                            item.style.display = 'none';
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>

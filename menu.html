@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - カフェ ルミエール | メニュー</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo"><a href="index.html">Cafe Lumière</a></div>
+        <nav class="nav">
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Top</a></li>
+                <li><a href="concept.html" class="nav-link">Concept</a></li>
+                <li><a href="menu.html" class="nav-link active">Menu</a></li>
+                <li><a href="access.html" class="nav-link">Access</a></li>
+                <li><a href="news.html" class="nav-link">News</a></li>
+            </ul>
+        </nav>
+        <div class="header-actions">
+            <a href="#" class="btn btn-reserve">ご予約</a>
+            <div class="hamburger">
+                <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="page-header">
+            <img src="assets/images/hero_coffee.png" alt="メニュー">
+            <h1>Menu</h1>
+        </div>
+
+        <section class="section">
+            <div class="container">
+
+                <div class="menu-tabs">
+                    <button class="tab-btn active" data-target="drink">Drink</button>
+                    <button class="tab-btn" data-target="food">Food</button>
+                    <button class="tab-btn" data-target="sweets">Sweets</button>
+                </div>
+
+                <!-- Drink Menu -->
+                <div id="drink" class="menu-category active">
+                    <div class="section-title">
+                        <span>Drink</span>
+                        <h2>こだわりのドリンク</h2>
+                    </div>
+                    <div class="menu-grid">
+                        <div class="menu-card">
+                            <div class="menu-img"><img src="assets/images/menu_drip.png" alt="Coffee Drip"></div>
+                            <div class="menu-content">
+                                <h3>ルミエールブレンド</h3>
+                                <p>当店自慢のオリジナルブレンド。</p>
+                                <span class="price">¥650</span>
+                            </div>
+                        </div>
+                        <div class="menu-card">
+                            <div class="menu-img"><img src="assets/images/menu_latte.png" alt="Latte"></div>
+                            <div class="menu-content">
+                                <h3>カフェラテ</h3>
+                                <p>濃厚なエスプレッソとミルクのハーモニー。</p>
+                                <span class="price">¥700</span>
+                            </div>
+                        </div>
+                        <div class="menu-card">
+                            <div class="menu-img"><img src="assets/images/hero_coffee.png" alt="Coffee"></div>
+                            <div class="menu-content">
+                                <h3>本日のシングルオリジン</h3>
+                                <p>日替わりで厳選した豆をお楽しみいただけます。</p>
+                                <span class="price">¥750</span>
+                            </div>
+                        </div>
+                        <div class="menu-card">
+                            <div class="menu-img"><img src="assets/images/menu_lemonade.png"
+                                    alt="Lemonade"></div>
+                            <!-- Save image as: assets/images/menu_lemonade.png -->
+                            <div class="menu-content">
+                                <h3>自家製レモネード</h3>
+                                <p>瀬戸内レモンを蜂蜜に漬け込んだ、爽やかな一杯。</p>
+                                <span class="price">¥700</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Food Menu -->
+                <div id="food" class="menu-category">
+                    <div class="section-title">
+                        <span>Food</span>
+                        <h2>お食事メニュー</h2>
+                    </div>
+                    <div class="menu-grid">
+                        <div class="menu-card">
+                            <div class="menu-img"><img src="assets/images/menu_item_3.png" alt="Quiche"></div>
+                            <div class="menu-content">
+                                <h3>自家製キッシュプレート</h3>
+                                <p>旬の野菜をたっぷり使ったキッシュ。</p>
+                                <span class="price">¥1,100</span>
+                            </div>
+                        </div>
+                        <div class="menu-card">
+                            <div class="menu-img"><img src="assets/images/menu_sandwich.png" alt="Sandwich"></div>
+                            <div class="menu-content">
+                                <h3>BLTサンドウィッチ</h3>
+                                <p>厚切りベーコンとフレッシュ野菜。</p>
+                                <span class="price">¥950</span>
+                            </div>
+                        </div>
+                        <div class="menu-card">
+                            <div class="menu-img"><img src="assets/images/menu_avocado_toast.png"
+                                    alt="Avocado Toast"></div>
+                            <!-- Save image as: assets/images/menu_avocado_toast.png -->
+                            <div class="menu-content">
+                                <h3>アボカドとポーチドエッグのトースト</h3>
+                                <p>濃厚なアボカドととろける卵のハーモニー。</p>
+                                <span class="price">¥1,200</span>
+                            </div>
+                        </div>
+                        <div class="menu-card">
+                            <div class="menu-img"><img src="assets/images/menu_curry.png"
+                                    alt="Curry"></div>
+                            <!-- Save image as: assets/images/menu_curry.png -->
+                            <div class="menu-content">
+                                <h3>特製スパイスカレー</h3>
+                                <p>数種類のスパイスをブレンドした香り高いカレー。</p>
+                                <span class="price">¥1,150</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sweets Menu -->
+                <div id="sweets" class="menu-category">
+                    <div class="section-title">
+                        <span>Sweets</span>
+                        <h2>手作りスイーツ</h2>
+                    </div>
+                    <div class="menu-grid">
+                        <div class="menu-card">
+                            <div class="menu-img"><img src="assets/images/menu_item_2.png" alt="Tart"></div>
+                            <div class="menu-content">
+                                <h3>季節のフルーツタルト</h3>
+                                <p>サクサクのタルト生地と旬のフルーツ。</p>
+                                <span class="price">¥850</span>
+                            </div>
+                        </div>
+                        <div class="menu-card">
+                            <div class="menu-img"><img src="assets/images/menu_chocolate_cake.png" alt="Cake"></div>
+                            <div class="menu-content">
+                                <h3>クラシックガトーショコラ</h3>
+                                <p>濃厚なチョコレートの味わい。</p>
+                                <span class="price">¥750</span>
+                            </div>
+                        </div>
+                        <div class="menu-card">
+                            <div class="menu-img"><img src="assets/images/menu_cheesecake.png"
+                                    alt="Cheesecake"></div>
+                            <!-- Save image as: assets/images/menu_cheesecake.png -->
+                            <div class="menu-content">
+                                <h3>バスクチーズケーキ</h3>
+                                <p>表面は香ばしく、中はトロトロの濃厚チーズケーキ。</p>
+                                <span class="price">¥800</span>
+                            </div>
+                        </div>
+                        <div class="menu-card">
+                            <div class="menu-img"><img src="assets/images/menu_affogato.png"
+                                    alt="Affogato"></div>
+                            <!-- Save image as: assets/images/menu_affogato.png -->
+                            <div class="menu-content">
+                                <h3>アフォガート</h3>
+                                <p>バニラアイスに熱々のエスプレッソをかけて。</p>
+                                <span class="price">¥750</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <a href="index.html" class="footer-logo">Cafe Lumière</a>
+            <div class="footer-sns">
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-line"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            </div>
+            <div class="footer-info">
+                <p>OPEN 10:00 - 20:00 / CLOSED Tue.</p>
+                <p>Tel: 03-1234-5678</p>
+            </div>
+            <p class="copyright">&copy; 2024 Cafe Lumière All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+    <script>
+        // Tab switching logic
+        document.addEventListener('DOMContentLoaded', () => {
+            const tabs = document.querySelectorAll('.tab-btn');
+            const contents = document.querySelectorAll('.menu-category');
+
+            tabs.forEach(tab => {
+                tab.addEventListener('click', () => {
+                    const target = tab.dataset.target;
+
+                    tabs.forEach(t => t.classList.remove('active'));
+                    contents.forEach(c => c.classList.remove('active'));
+
+                    tab.classList.add('active');
+                    const targetContent = document.getElementById(target);
+                    if (targetContent) {
+                        targetContent.classList.add('active');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>
